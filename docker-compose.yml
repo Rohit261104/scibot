@@ -38,7 +38,8 @@ x-scibot-app: &scibot-app
     - "host.docker.internal:host-gateway"   # reach Ollama etc. running on the host
   volumes:
     - scibot-data:/app/app/data      # SQLite users DB, uploads, collection metadata
-    - scibot-cache:/root/.cache      # downloaded OCR / speech / embedding models
+    - scibot-cache:/root/.cache
+    - ./models:/models:ro      # downloaded OCR / speech / embedding models
   depends_on:
     redis:
       condition: service_healthy

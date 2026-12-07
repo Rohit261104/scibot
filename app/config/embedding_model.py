@@ -58,6 +58,21 @@ _EMBEDDING_PACKAGES: dict[str, str] = {
     "ibm": "langchain_ibm",
 }
 
+SCIBOT_RETRIEVER_PATH = "/models/scibot-sci-retriever"
+_BGE_QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
+
+
+def _make_prefixed_hf(model_name: str, **kwargs):
+    from langchain_huggingface import HuggingFaceEmbeddings
+
+    class PrefixedHFEmbeddings(HuggingFaceEmbeddings):
+        def embed_query(self, text: str) -> list[float]:
+            return super().embed_query(_BGE_QUERY_PREFIX + text)
+
+    return PrefixedHFEmbeddings(model_name=model_name, **kwargs)
+
+
+
 _EMBEDDING_REGISTRY: list[dict[str, Any]] = [
     {
         "provider": "openai",
@@ -120,6 +135,7 @@ _EMBEDDING_REGISTRY: list[dict[str, Any]] = [
         "default_model": "sentence-transformers/all-MiniLM-L6-v2",
         "supports_dimensions": False,
         "models": [
+            {"id": "/models/scibot-sci-retriever", "name": "SciBot fine-tuned scientific retriever (ours)"},
             {"id": "sentence-transformers/all-MiniLM-L6-v2", "name": "All MiniLM L6 v2"},
             {"id": "sentence-transformers/all-mpnet-base-v2", "name": "All MPNet Base v2"},
             {"id": "BAAI/bge-small-en-v1.5", "name": "BGE Small EN v1.5"},
@@ -262,6 +278,8 @@ def _build_embedding_model(config: dict[str, Any] | None = None) -> Any:
     if provider == "huggingface":
         from langchain_huggingface import HuggingFaceEmbeddings
 
+        if model == SCIBOT_RETRIEVER_PATH:
+            return _make_prefixed_hf(model, model_kwargs={"device": "cpu"}, **extra_kwargs)
         return HuggingFaceEmbeddings(
             model_name=model,
             **extra_kwargs,

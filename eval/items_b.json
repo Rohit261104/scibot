@@ -1,0 +1,218 @@
+[
+ {
+  "id": 7,
+  "answerable": true,
+  "question": "What is the Calvin cycle?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "ate, ferricyanide or benzoquinone after exposure to light. In the Hill reaction:[93] 2 H2O + 2 A + (light, chloroplasts) \u2192 2 AH2 + O2 A is the electron acceptor. Therefore, in light, the electron acceptor is reduced and oxygen is evolved. Samuel Ruben and Martin Kamen used radioactive isotopes to determine that the oxygen liberated in photosynthesis came from the water. Melvin Calvin works in his photosynthesis laboratory. Melvin Calvin and Andrew Benson, along with James Bassham, elucidated the path of carbon assimilation (the photosynthetic carbon reduction cycle) in plants. The carbon reduction cycle is known as the Calvin cycle, but many scientists refer to it as the Calvin-Benson, Benson-Calvin, or even Calvin-Benson-Bassham (or CBB) Cycle. Nobel Prize\u2013winning scientist Rudolph A. Marcus was later able to discover the function and significance of the electron transport chain. Otto H"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "valents that are used to drive the water-oxidizing reaction (Kok's S-state diagrams). The hydrogen ions are released in the thylakoid lumen and therefore contribute to the transmembrane chemiosmotic potential that leads to ATP synthesis. Oxygen is a waste product of light-dependent reactions, but the majority of organisms on Earth use oxygen and its energy for cellular respiration, including photosynthetic organisms.[31] Light-independent reactions Calvin cycle Main articles: Calvin cycle and Carbon fixation In the light-independent (or \"dark\") reactions, the enzyme RuBisCO captures CO2 from the atmosphere and, in a process called the Calvin cycle, uses the newly formed NADPH and releases three-carbon sugars, which are later combined to form sucrose and starch. The overall equation for the light-independent reactions in green plants is[30]: 128 3 CO2 + 9 ATP + 6 NADPH + 6 H+ \u2192 C3H6O3-pho"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": ", the enzyme that captures carbon dioxide in the light-independent reactions, has a binding affinity for both carbon dioxide and oxygen. When the concentration of carbon dioxide is high, RuBisCO will fix carbon dioxide. However, if the carbon dioxide concentration is low, RuBisCO will bind oxygen instead of carbon dioxide. This process, called photorespiration, uses energy, but does not produce sugars. RuBisCO oxygenase activity is disadvantageous to plants for several reasons: One product of oxygenase activity is phosphoglycolate (2 carbon) instead of 3-phosphoglycerate (3 carbon). Phosphoglycolate cannot be metabolized by the Calvin-Benson cycle and represents carbon lost from the cycle. A high oxygenase activity, therefore, drains the sugars that are required to recycle ribulose 5-bisphosphate and for the continuation of the Calvin-Benson cycle. Phosphoglycolate is quickly metabolized"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "gars that are required to recycle ribulose 5-bisphosphate and for the continuation of the Calvin-Benson cycle. Phosphoglycolate is quickly metabolized to glycolate that is toxic to a plant at a high concentration; it inhibits photosynthesis. Salvaging glycolate is an energetically expensive process that uses the glycolate pathway, and only 75% of the carbon is returned to the Calvin-Benson cycle as 3-phosphoglycerate. The reactions also produce ammonia (NH3), which is able to diffuse out of the plant, leading to a loss of nitrogen. A highly simplified summary is: 2 glycolate + ATP \u2192 3-phosphoglycerate + carbon dioxide + ADP + NH3 The salvaging pathway for the products of RuBisCO oxygenase activity is more commonly known as photorespiration, since it is characterized by light-dependent oxygen consumption and the release of carbon dioxide. See also icon Environment portal icon Ecology port"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "answerable": true,
+  "question": "Which enzyme fixes carbon dioxide during photosynthesis?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "ered in 1779 by Jan Ingenhousz who showed that plants need light, not just soil and water. Overview Main article: Biological carbon fixation Photosynthesis changes sunlight into chemical energy, splits water to liberate O2, and fixes CO2 into sugar. Most photosynthetic organisms are photoautotrophs, which means that they are able to synthesize food directly from carbon dioxide and water using energy from light. However, not all organisms use carbon dioxide as a source of carbon atoms to carry out photosynthesis; photoheterotrophs use organic compounds, rather than carbon dioxide, as a source of carbon.[2] In plants, algae, and cyanobacteria, photosynthesis releases oxygen. This oxygenic photosynthesis is by far the most common type of photosynthesis used by living organisms. Some shade-loving plants (sciophytes) produce such low levels of oxygen during photosynthesis that they use all of"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": " the CO2 at night, when their stomata are open. CAM plants store the CO2 mostly in the form of malic acid via carboxylation of phosphoenolpyruvate to oxaloacetate, which is then reduced to malate. Decarboxylation of malate during the day releases CO2 inside the leaves, thus allowing carbon fixation to 3-phosphoglycerate by RuBisCO. CAM is used by 16,000 species of plants.[36] Calcium-oxalate-accumulating plants, such as Amaranthus hybridus and Colobanthus quitensis, show a variation of photosynthesis where calcium oxalate crystals function as dynamic carbon pools, supplying carbon dioxide (CO2) to photosynthetic cells when stomata are partially or totally closed. This process was named alarm photosynthesis. Under stress conditions (e.g., water deficit), oxalate released from calcium oxalate crystals is converted to CO2 by an oxalate oxidase enzyme, and the produced CO2 can support the Ca"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "synthesis used by living organisms. Some shade-loving plants (sciophytes) produce such low levels of oxygen during photosynthesis that they use all of it themselves instead of releasing it to the atmosphere.[15] Although there are some differences between oxygenic photosynthesis in plants, algae, and cyanobacteria, the overall process is quite similar in these organisms. There are also many varieties of anoxygenic photosynthesis, used mostly by bacteria, which consume carbon dioxide but do not release oxygen or which produce elemental sulfur instead of molecular oxygen.[16][17] Carbon dioxide is converted into sugars in a process called carbon fixation; photosynthesis captures energy from sunlight to convert carbon dioxide into carbohydrates. Carbon fixation is an endothermic redox reaction. In general outline, photosynthesis is the opposite of cellular respiration: while photosynthesis "
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": ", the enzyme that captures carbon dioxide in the light-independent reactions, has a binding affinity for both carbon dioxide and oxygen. When the concentration of carbon dioxide is high, RuBisCO will fix carbon dioxide. However, if the carbon dioxide concentration is low, RuBisCO will bind oxygen instead of carbon dioxide. This process, called photorespiration, uses energy, but does not produce sugars. RuBisCO oxygenase activity is disadvantageous to plants for several reasons: One product of oxygenase activity is phosphoglycolate (2 carbon) instead of 3-phosphoglycerate (3 carbon). Phosphoglycolate cannot be metabolized by the Calvin-Benson cycle and represents carbon lost from the cycle. A high oxygenase activity, therefore, drains the sugars that are required to recycle ribulose 5-bisphosphate and for the continuation of the Calvin-Benson cycle. Phosphoglycolate is quickly metabolized"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "answerable": true,
+  "question": "What do ATP and NADPH do in the light-independent reactions?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "valents that are used to drive the water-oxidizing reaction (Kok's S-state diagrams). The hydrogen ions are released in the thylakoid lumen and therefore contribute to the transmembrane chemiosmotic potential that leads to ATP synthesis. Oxygen is a waste product of light-dependent reactions, but the majority of organisms on Earth use oxygen and its energy for cellular respiration, including photosynthetic organisms.[31] Light-independent reactions Calvin cycle Main articles: Calvin cycle and Carbon fixation In the light-independent (or \"dark\") reactions, the enzyme RuBisCO captures CO2 from the atmosphere and, in a process called the Calvin cycle, uses the newly formed NADPH and releases three-carbon sugars, which are later combined to form sucrose and starch. The overall equation for the light-independent reactions in green plants is[30]: 128 3 CO2 + 9 ATP + 6 NADPH + 6 H+ \u2192 C3H6O3-pho"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "hydrogen freed by the splitting of water is used in the creation of two important molecules that participate in energetic processes: reduced nicotinamide adenine dinucleotide phosphate (NADPH) and ATP. In plants, algae, and cyanobacteria, sugars are synthesized by a subsequent sequence of light-independent reactions called the Calvin cycle. In this process, atmospheric carbon dioxide is incorporated into already existing organic compounds, such as ribulose bisphosphate (RuBP).[6] Using the ATP and NADPH produced by the light-dependent reactions, the resulting compounds are then reduced and removed to form further carbohydrates, such as glucose. In other bacteria, different mechanisms like the reverse Krebs cycle are used to achieve the same end. The first photosynthetic organisms probably evolved early in the evolutionary history of life using reducing agents such as hydrogen or hydrogen"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "ounds (such as arsenite) for water in the electron-supply role; for example some microbes use sunlight to oxidize arsenite to arsenate:[21] The equation for this reaction is: CO2 carbon dioxide + (AsO3\u2212 3) arsenite + photons light energy \u2192 (AsO3\u2212 4) arsenate + CO carbon monoxide (used to build other compounds in subsequent reactions)[22] Photosynthesis occurs in two stages. In the first stage, light-dependent reactions or light reactions capture the energy of light and use it to make the hydrogen carrier NADPH and the energy-storage molecule ATP. During the second stage, the light-independent reactions use these products to capture and reduce carbon dioxide. Most organisms that use oxygenic photosynthesis use visible light for the light-dependent reactions, although at least three use shortwave infrared or, more specifically, far-red radiation.[23] Some organisms employ even more radical"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "m sucrose and starch. The overall equation for the light-independent reactions in green plants is[30]: 128 3 CO2 + 9 ATP + 6 NADPH + 6 H+ \u2192 C3H6O3-phosphate + 9 ADP + 8 Pi + 6 NADP+ + 3 H2O Overview of the Calvin cycle and carbon fixation Carbon fixation produces the three-carbon sugar intermediate, which is then converted into the final carbohydrate products. The simple carbon sugars photosynthesis produces are then used to form other organic compounds, such as the building material cellulose, the precursors for lipid and amino acid biosynthesis, or as a fuel in cellular respiration. The latter occurs not only in plants but also in animals when the carbon and energy from plants is passed through a food chain. The fixation or reduction of carbon dioxide is a process in which carbon dioxide combines with a five-carbon sugar, ribulose 1,5-bisphosphate, to yield two molecules of a three-car"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "answerable": true,
+  "question": "Which carbohydrates are made from the carbon fixed in photosynthesis?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "s. Carbon fixation is an endothermic redox reaction. In general outline, photosynthesis is the opposite of cellular respiration: while photosynthesis is a process of reduction of carbon dioxide to carbohydrates, cellular respiration is the oxidation of carbohydrates or other nutrients to carbon dioxide. Nutrients used in cellular respiration include carbohydrates, amino acids and fatty acids. These nutrients are oxidized to produce carbon dioxide and water, and to release chemical energy to drive the organism's metabolism. Photosynthesis and cellular respiration are distinct processes, as they take place through different sequences of chemical reactions and in different cellular compartments (cellular respiration in mitochondria).[18][19] The general equation for photosynthesis as first proposed by Cornelis van Niel is:[20] CO2 carbon dioxide + 2H2A electron donor + photons light energy "
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "dependent stage. Second, Blackman's experiments illustrate the concept of limiting factors. Another limiting factor is the wavelength of light. Cyanobacteria, which reside several meters underwater, cannot receive the correct wavelengths required to cause photoinduced charge separation in conventional photosynthetic pigments. To combat this problem, Cyanobacteria have a light-harvesting complex called Phycobilisome.[116] This complex is made up of a series of proteins with different pigments which surround the reaction center. Carbon dioxide levels and photorespiration Photorespiration As carbon dioxide concentrations rise, the rate at which sugars are made by the light-independent reactions increases until limited by other factors. RuBisCO, the enzyme that captures carbon dioxide in the light-independent reactions, has a binding affinity for both carbon dioxide and oxygen. When the conc"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "synthesis used by living organisms. Some shade-loving plants (sciophytes) produce such low levels of oxygen during photosynthesis that they use all of it themselves instead of releasing it to the atmosphere.[15] Although there are some differences between oxygenic photosynthesis in plants, algae, and cyanobacteria, the overall process is quite similar in these organisms. There are also many varieties of anoxygenic photosynthesis, used mostly by bacteria, which consume carbon dioxide but do not release oxygen or which produce elemental sulfur instead of molecular oxygen.[16][17] Carbon dioxide is converted into sugars in a process called carbon fixation; photosynthesis captures energy from sunlight to convert carbon dioxide into carbohydrates. Carbon fixation is an endothermic redox reaction. In general outline, photosynthesis is the opposite of cellular respiration: while photosynthesis "
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": " Senebier, a Swiss pastor, botanist, and naturalist, demonstrated that green plants consume carbon dioxide and release oxygen under the influence of light. Soon afterward, Nicolas-Th\u00e9odore de Saussure showed that the increase in mass of the plant as it grows could not be due only to uptake of CO2 but also to the incorporation of water. Thus, the basic reaction by which organisms use photosynthesis to produce food (such as glucose) was outlined.[92] Refinements Cornelis Van Niel made key discoveries explaining the chemistry of photosynthesis. By studying purple sulfur bacteria and green bacteria, he was the first to demonstrate that photosynthesis is a light-dependent redox reaction in which hydrogen reduces (donates its atoms as electrons and protons to) carbon dioxide. Robert Emerson discovered two light reactions by testing plant productivity using different wavelengths of light. With "
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "answerable": true,
+  "question": "Where does the oxygen released during photosynthesis come from?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "e electron is displaced from the photosystem, the electron is passed down the electron acceptor molecules and returns to photosystem I, from where it was emitted, hence the name cyclic reaction. Water photolysis Main articles: Photodissociation and Oxygen evolution Linear electron transport through a photosystem will leave the reaction center of that photosystem oxidized. Elevating another electron will first require re-reduction of the reaction center. The excited electrons lost from the reaction center (P700) of photosystem I are replaced by transfer from plastocyanin, whose electrons come from electron transport through photosystem II. Photosystem II, as the first step of the Z-scheme, requires an external source of electrons to reduce its oxidized chlorophyll a reaction center. The source of electrons for photosynthesis in green plants and cyanobacteria is water. Two water molecules "
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": " the CO2 at night, when their stomata are open. CAM plants store the CO2 mostly in the form of malic acid via carboxylation of phosphoenolpyruvate to oxaloacetate, which is then reduced to malate. Decarboxylation of malate during the day releases CO2 inside the leaves, thus allowing carbon fixation to 3-phosphoglycerate by RuBisCO. CAM is used by 16,000 species of plants.[36] Calcium-oxalate-accumulating plants, such as Amaranthus hybridus and Colobanthus quitensis, show a variation of photosynthesis where calcium oxalate crystals function as dynamic carbon pools, supplying carbon dioxide (CO2) to photosynthetic cells when stomata are partially or totally closed. This process was named alarm photosynthesis. Under stress conditions (e.g., water deficit), oxalate released from calcium oxalate crystals is converted to CO2 by an oxalate oxidase enzyme, and the produced CO2 can support the Ca"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "ich does not produce oxygen. Some bacteria (e.g. purple bacteria) use bacteriochlorophyll to split hydrogen sulfide as a reductant instead of water, releasing sulfur instead of oxygen, which was a dominant form of photosynthesis in the euxinic Canfield oceans during the Boring Billion.[3][4] Archaea such as Halobacterium also perform a type of non-carbon-fixing anoxygenic photosynthesis, where the simpler photopigment retinal and its microbial rhodopsin derivatives are used to absorb green light and produce a proton (hydron) gradient across the cell membrane, and the subsequent ion movement powers transmembrane proton pumps to directly synthesize adenosine triphosphate (ATP), the \"energy currency\" of cells. Such archaeal photosynthesis might have been the earliest form of photosynthesis that evolved on Earth, as far back as the Paleoarchean, preceding that of cyanobacteria (see Purple Ea"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "torespiration by the oxygenase activity of ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO) and decrease in carbon fixation. Some plants have evolved mechanisms to increase the CO2 concentration in the leaves under these conditions.[32] Plants that use the C4 carbon fixation process chemically fix carbon dioxide in the cells of the mesophyll by adding it to the three-carbon molecule phosphoenolpyruvate (PEP), a reaction catalyzed by an enzyme called PEP carboxylase, creating the four-carbon organic acid oxaloacetic acid. Oxaloacetic acid or malate synthesized by this process is then translocated to specialized bundle sheath cells where the enzyme RuBisCO and other Calvin cycle enzymes are located, and where CO2 released by decarboxylation of the four-carbon acids is then fixed by RuBisCO activity to the three-carbon 3-phosphoglyceric acids. The physical separation of RuBisCO fro"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "answerable": true,
+  "question": "What is C4 carbon fixation?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "ylation of the four-carbon acids is then fixed by RuBisCO activity to the three-carbon 3-phosphoglyceric acids. The physical separation of RuBisCO from the oxygen-generating light reactions reduces photorespiration and increases CO2 fixation and, thus, the photosynthetic capacity of the leaf.[33] C4 plants can produce more sugar than C3 plants in conditions of high light and temperature. Many important crop plants are C4 plants, including maize, sorghum, sugarcane, and millet. Plants that do not use PEP-carboxylase in carbon fixation are called C3 plants because the primary carboxylation reaction, catalyzed by RuBisCO, produces the three-carbon 3-phosphoglyceric acids directly in the Calvin-Benson cycle. Over 90% of plants use C3 carbon fixation, compared to 3% that use C4 carbon fixation;[34] however, the evolution of C4 in over sixty plant lineages makes it a striking example of conver"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "ation, compared to 3% that use C4 carbon fixation;[34] however, the evolution of C4 in over sixty plant lineages makes it a striking example of convergent evolution.[32] C2 photosynthesis, which involves carbon-concentration by selective breakdown of photorespiratory glycine, is both an evolutionary precursor to C4 and a useful carbon-concentrating mechanism in its own right.[35] Xerophytes, such as cacti and most succulents, also use PEP carboxylase to capture carbon dioxide in a process called Crassulacean acid metabolism (CAM). In contrast to C4 metabolism, which spatially separates the CO2 fixation to PEP from the Calvin cycle, CAM temporally separates these two processes. CAM plants have a different leaf anatomy from C3 plants, and fix the CO2 at night, when their stomata are open. CAM plants store the CO2 mostly in the form of malic acid via carboxylation of phosphoenolpyruvate to "
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": " and cellulose, as well as glucose and fructose. The sugars produced during carbon metabolism yield carbon skeletons that can be used for other metabolic reactions like the production of amino acids and lipids. Carbon concentrating mechanisms On land Main articles: C4 carbon fixation, CAM photosynthesis, and Alarm photosynthesis Overview of C4 carbon fixation. (This image mistakenly shows lactic acid instead of pyruvate, and all the species ending in \"-ate\" are shown as unionized acids, such as malic acid and so on). In hot and dry conditions, plants close their stomata to prevent water loss. Under these conditions, CO2 will decrease and oxygen gas, produced by the light reactions of photosynthesis, will increase, causing an increase of photorespiration by the oxygenase activity of ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO) and decrease in carbon fixation. Some plants have"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "torespiration by the oxygenase activity of ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO) and decrease in carbon fixation. Some plants have evolved mechanisms to increase the CO2 concentration in the leaves under these conditions.[32] Plants that use the C4 carbon fixation process chemically fix carbon dioxide in the cells of the mesophyll by adding it to the three-carbon molecule phosphoenolpyruvate (PEP), a reaction catalyzed by an enzyme called PEP carboxylase, creating the four-carbon organic acid oxaloacetic acid. Oxaloacetic acid or malate synthesized by this process is then translocated to specialized bundle sheath cells where the enzyme RuBisCO and other Calvin cycle enzymes are located, and where CO2 released by decarboxylation of the four-carbon acids is then fixed by RuBisCO activity to the three-carbon 3-phosphoglyceric acids. The physical separation of RuBisCO fro"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "answerable": false,
+  "question": "What was the budget of the first NASA mission to study photosynthesis in orbit?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "y start\". New Scientist. Archived from the original on 1 May 2015. Retrieved 8 September 2017. Hooper R (19 August 2006). \"Revealing the dawn of photosynthesis\". New Scientist. Archived from the original on 24 May 2015. Retrieved 8 September 2017. Cardona T (March 2018). \"Early Archean origin of heterodimeric Photosystem I\". Heliyon. 4 (3) e00548. Bibcode:2018Heliy...400548C. doi:10.1016/j.heliyon.2018.e00548. PMC 5857716. PMID 29560463. Howard V (7 March 2018). \"Photosynthesis Originated A Billion Years Earlier Than We Thought, Study Shows\". Astrobiology Magazine. Archived from the original on October 1, 2020. Retrieved 23 March 2018. Demoulin, Catherine F.; Lara, Yannick J.; Lambion, Alexandre; Javaux, Emmanuelle J. (2024). \"Oldest thylakoids in fossil cells directly evidence oxygenic photosynthesis\". Nature. 625 (7995): 529\u2013534. Bibcode:2024Natur.625..529D. doi:10.1038/s41586-023-0689"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": " since it is characterized by light-dependent oxygen consumption and the release of carbon dioxide. See also icon Environment portal icon Ecology portal Earth sciences portal Jan Anderson (scientist) \u2013 New Zealand scientist Artificial photosynthesis \u2013 Artificial process that uses sunlight energy to drive chemical synthesis Chemosynthesis \u2013 Biological process Daily light integral \u2013 Daily total of photosynthetic light per area Integrated fluorometer \u2013 Instruments measuring photosynthetic rates Organic reaction \u2013 Chemical reactions involving organic compounds Photobiology \u2013 Scientific study of light's effect on living organisms Photoinhibition Quantasome \u2013 Particle found in living cells Quantum biology \u2013 Application of quantum mechanics and chemistry to biology Radiosynthesis \u2013 Biological process Red edge \u2013 Region of change in vegetation reflectance Vitamin D \u2013 Essential nutrient Notes /\u02ccfo"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "int, high optimum temperature, high stomatal resistances and lower mesophyll resistances for gas diffusion and rates never saturated at full sun light.[109] The research at Arizona was designated a Citation Classic in 1986.[107] These species were later termed C4 plants as the first stable compound of CO2 fixation in light has four carbons as malate and aspartate.[110][111][112] Other species that lack Kranz anatomy were termed C3 type such as cotton and sunflower, as the first stable carbon compound is the three-carbon PGA. At 1000 ppm CO2 in measuring air, both the C3 and C4 plants had similar leaf photosynthetic rates around 60 \u03bcmol CO2\u00b7m\u22122\u00b7s\u22121 indicating the suppression of photorespiration in C3 plants.[107] Factors The leaf is the primary site of photosynthesis in plants. There are four main factors influencing photosynthesis and several corollary factors. The four main are:[113] Li"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "e electron is displaced from the photosystem, the electron is passed down the electron acceptor molecules and returns to photosystem I, from where it was emitted, hence the name cyclic reaction. Water photolysis Main articles: Photodissociation and Oxygen evolution Linear electron transport through a photosystem will leave the reaction center of that photosystem oxidized. Elevating another electron will first require re-reduction of the reaction center. The excited electrons lost from the reaction center (P700) of photosystem I are replaced by transfer from plastocyanin, whose electrons come from electron transport through photosystem II. Photosystem II, as the first step of the Z-scheme, requires an external source of electrons to reduce its oxidized chlorophyll a reaction center. The source of electrons for photosynthesis in green plants and cyanobacteria is water. Two water molecules "
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "answerable": false,
+  "question": "Who is the current president of the International Society of Photosynthesis Research?",
+  "passages": [
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "2011). Biology (International ed.). Upper Saddle River, NJ: Pearson Education. pp. 235, 244. ISBN 978-0-321-73975-9. This initial incorporation of carbon into organic compounds is known as carbon fixation Olson JM (May 2006). \"Photosynthesis in the Archean era\". Photosynthesis Research. 88 (2): 109\u2013117. Bibcode:2006PhoRe..88..109O. doi:10.1007/s11120-006-9040-5. PMID 16453059. Buick R (Aug 2008). \"When did oxygenic photosynthesis evolve?\". Philosophical Transactions of the Royal Society of London, Series B. 363 (1504): 2731\u20132743. Bibcode:2008RSPTB.363.2731B. doi:10.1098/rstb.2008.0041. PMC 2606769. PMID 18468984. Nealson KH, Conrad PG (Dec 1999). \"Life: past, present and future\". Philosophical Transactions of the Royal Society of London, Series B. 354 (1392): 1923\u20131939. Bibcode:1999RSPTB.354.1923N. doi:10.1098/rstb.1999.0532. PMC 1692713. PMID 10670014. Whitmarsh, John; Govindjee (1999)."
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "sts. II. Photophosphorylation, the conversion of light into phosphate bond energy\". Journal of the American Chemical Society. 76 (24): 6324\u20136329. doi:10.1021/ja01653a025. Arnon DI (1956). \"Phosphorus metabolism and photosynthesis\". Annual Review of Plant Physiology. 7: 325\u2013354. Bibcode:1956ARPP....7..325A. doi:10.1146/annurev.pp.07.060156.001545. \"Photosynthesis\". Online Etymology Dictionary. Archived from the original on 2013-03-07. Retrieved 2013-05-23. Liddell HG, Scott R. \"\u03c6\u1ff6\u03c2\". A Greek\u2013English Lexicon. Perseus Project. Archived from the original on 2014-10-19. Retrieved 2023-09-03. Liddell HG, Scott R. \"\u03c3\u03cd\u03bd\u03b8\u03b5\u03c3\u03b9\u03c2\". A Greek\u2013English Lexicon. Perseus Project. Archived from the original on 2014-06-14. Retrieved 2023-09-03. Gest H (2002). \"History of the word photosynthesis and evolution of its definition\". Photosynthesis Research. 73 (1\u20133): 7\u201310. Bibcode:2002PhoRe..73....7G. doi:10.1023/"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "7). \"Carbon Dioxide Reduction by Anaerobic Bacteria\". In Aresta, M.; Forti, G. (eds.). Carbon Dioxide as a Source of Carbon: Biochemical and Chemical Uses. Dordrecht: Springer Netherlands. pp. 263\u2013273. doi:10.1007/978-94-009-3923-3_14. ISBN 978-94-009-3923-3. Retrieved 2024-06-10. Stefano, George B.; Snyder, Christopher; Kream, Richard M. (2015-07-17). \"Mitochondria, Chloroplasts in Animal and Plant Cells: Significance of Conformational Matching\". Medical Science Monitor: International Medical Journal of Experimental and Clinical Research. 21: 2073\u20132078. doi:10.12659/MSM.894758. PMC 4517925. PMID 26184462. Shimakawa, Ginga; Matsuda, Yusuke; Burlacot, Adrien (2024). \"Crosstalk between photosynthesis and respiration in microbes\". Journal of Biosciences. 49 (2): 45. doi:10.1007/s12038-023-00417-4. PMID 38516912. Whitmarsh & Govindjee 1999, p. 13. Anaerobic Photosynthesis, Chemical & Enginee"
+   },
+   {
+    "title": "photosynthesis",
+    "url": "photosynthesis",
+    "text": "agile Earth in Priestley's bell jar\". Extreme Physiology & Medicine. 1 (1) 4. doi:10.1186/2046-7648-1-4. PMC 3707099. PMID 23849304. Gest H (2000). \"Bicentenary homage to Dr Jan Ingen-Housz, MD (1730-1799), pioneer of photosynthesis research\". Photosynthesis Research. 63 (2): 183\u2013190. Bibcode:2000PhoRe..63..183G. doi:10.1023/A:1006460024843. PMID 16228428. Rabinowitch EI (1945). Photosynthesis and Related Processes. Vol. 1. Archived from the original on 2020-08-06. Retrieved 2019-12-14 \u2013 via Biodiversity Heritage Library. Walker DA (2002). \"'And whose bright presence' \u2013 an appreciation of Robert Hill and his reaction\" (PDF). Photosynthesis Research. 73 (1\u20133): 51\u201354. Bibcode:2002PhoRe..73...51W. doi:10.1023/A:1020479620680. PMID 16245102. ProQuest 753892870. Otto Warburg \u2013 Biography Archived 2010-12-15 at the Wayback Machine. Nobelprize.org (1970-08-01). Retrieved on 2011-11-03. Kandler O"
+   }
+  ]
+ }
+]

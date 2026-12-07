@@ -1,0 +1,26 @@
+﻿id,answerable,question,draft_answer,checked_answer,checker_verified,checker_changed_answer,checker_flags,checker_ungrounded,checker_missing,invalid_citations_off,invalid_citations_on,claims_off,unsupported_off,claims_on,unsupported_on,unsupported_claims_off,unsupported_claims_on,hand_unsupported_off,hand_unsupported_on,notes
+1,True,What is photosynthesis?,"Photosynthesis is a system of biological processes used by autotrophic organisms—such as plants, algae, and cyanobacteria—to convert light energy into chemical energy to fuel their metabolism [3]. This energy is stored in the form of carbohydrates, which are produced from carbon dioxide and water [3][4].
+
+Key aspects of photosynthesis include:
+
+*   **Mechanism:** The process captures energy from sunlight to convert carbon dioxide into sugars through a process known as carbon fixation [4]. This is an endothermic redox reaction and is essentially the opposite of cellular respiration [4].
+*   **Types of Photosynthesis:**
+    *   **Oxygenic Photosynthesis:** The most common form, which releases oxygen as a byproduct of water splitting [3]. While most plants release this oxygen into the atmosphere, some shade-loving plants use all the oxygen they produce for their own needs [4].
+    *   **Anoxygenic Photosynthesis:** Used primarily by certain bacteria, this process consumes carbon dioxide but does not release oxygen; instead, it may produce substances like elemental sulfur [4].
+*   **Location:** In plants, the primary site of photosynthesis is the chloroplasts [1].
+*   **Influencing Factors:** The efficiency and rate of photosynthesis are limited by several environmental factors, including:
+    *   Light irradiance (intensity) and wavelength [1].
+    *   Carbon dioxide concentration [1].
+    *   Availability of water [1].
+    *   Temperature [1].
+    *   Leaf area and shading by other plants [1].
+
+Photosynthetic activity occurs globally, carried out by both terrestrial vegetation and oceanic phytoplankton [3].","Photosynthesis is a process used by organisms such as plants and algae [4]. The process produces carbohydrates which are stored in or used by the plant [3].
+
+Key aspects of photosynthesis include:
+
+*   **Oxygen Production:** Oxygenic photosynthesis occurs in plants and algae [4]. While most plants release oxygen into the atmosphere, some shade-loving plants (sciophytes) use all the oxygen they produce for their own needs [4].
+*   **Location:** There is a primary site of photosynthesis in plants [1].
+*   **Influencing Factors:** Photosynthesis is limited by environmental factors, including light irradiance and wavelength, water absorption, carbon dioxide concentration, and temperature [1].
+
+Photosynthetic activity occurs globally, including in oceanic phytoplankton [3].",False,True,"The terms 'autotrophic', 'cyanobacteria', 'chemical energy', and 'metabolism' are not supported by the excerpt for source [3]. | The claim that carbohydrates are produced from 'carbon dioxide and water' is not supported by sources [3] or [4] (though these are listed as factors in [1]). | Claims regarding 'carbon fixation', 'sugars', 'endothermic redox reaction', and 'cellular respiration' are not supported by source [4]. | The section on 'Anoxygenic Photosynthesis' and its byproducts (bacteria, sulfur) is not supported by source [4]. | The term 'chloroplasts' is not present in the excerpt for source [1]. | The factor 'Leaf area and shading' is not supported by source [1].","[3] autotrophic organisms, cyanobacteria, chemical energy, metabolism | [3][4] water as a reactant for carbohydrates | [4] carbon fixation, sugars, endothermic redox reaction, cellular respiration | [4] Anoxygenic Photosynthesis, bacteria, elemental sulfur | [1] chloroplasts | [1] Leaf area and shading",,[],[],19,0,7,0,,,,,
